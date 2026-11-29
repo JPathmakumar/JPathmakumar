@@ -1,15 +1,15 @@
 # 👋 Hey, I'm Jonathan Pathmakumar
 
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:123B70,100:007BFF&height=220&section=header&text=JONATHAN%20PATHMAKUMAR&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20SOFTWARE%20ENGINEER&descSize=17&descAlignY=58" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Aspiring+Software+Engineer;Building+ideas+into+reality;Think.+Code.+Create.+Repeat.)](https://git.io/typing-svg)
 
-### 💻 Developer | 🚀 Creator | 🎯 Future Software Engineer
+### 💻 Developer | 🚀 Creator | 🧠 Founder of CodeMind
 
 [![GitHub](https://img.shields.io/badge/GitHub-JPathmakumar-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF)](https://github.com/JPathmakumar)
+[![Projects](https://img.shields.io/badge/Projects-Explore-007BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JPathmakumar?tab=repositories)
 
 </div>
 
@@ -17,11 +17,12 @@
 
 ## `01` // ABOUT ME
 
-Hey! I'm **Jonathan Pathmakumar**, an aspiring software engineer passionate about programming, technology, and building innovative software.
+Hey! I'm **Jonathan Pathmakumar**, an aspiring software engineer passionate about programming, technology, artificial intelligence, and building innovative software.
 
 - 💻 Learning software engineering independently.
-- 🚀 Building real-world applications and experiments.
-- 🧠 Exploring frontend and backend development.
+- 🚀 Building real-world applications.
+- 🧠 Exploring AI, multi-agent systems, and software architecture.
+- 🌐 Developing frontend and backend applications.
 - 📚 Improving my programming skills every day.
 - 🎯 Working towards becoming a professional software engineer.
 
@@ -29,20 +30,37 @@ Hey! I'm **Jonathan Pathmakumar**, an aspiring software engineer passionate abou
 
 ---
 
-## ⚡ CURRENTLY WORKING ON
+## `02` // CURRENTLY WORKING ON
 
-<img align="right" width="100" src="https://skillicons.dev/icons?i=js&theme=dark" />
+<div align="center">
 
-- 🔭 Building **CodeMind**
+<img src="./codemind-logo.png" width="150" alt="CodeMind Logo"/>
 
-<br clear="right"/>
+# 🧠 CodeMind
 
-> [!IMPORTANT]
-> Always learning. Always building. Never stopping.
+### AI-Powered Code Intelligence Platform
 
+**Think smarter. Understand code. Build better software.**
 
+</div>
 
-## `02` // TECH STACK
+I'm building **CodeMind**, an AI-powered developer tool designed to help developers understand, explore, and analyze codebases.
+
+### Core Development Goals
+
+- 🤖 Multi-agent AI architecture.
+- 📂 GitHub repository and ZIP importing.
+- 🔍 Intelligent code exploration.
+- 🧠 Code analysis and understanding.
+- 🕸️ Dependency graph visualization.
+- ⚡ Developer productivity tools.
+- 🔗 Full-stack architecture.
+
+[![CodeMind Repository](https://img.shields.io/badge/EXPLORE-CODEMIND-007BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JPathmakumar/CodeMind)
+
+---
+
+## `03` // TECH STACK
 
 ### Currently Working With
 
@@ -50,39 +68,51 @@ Hey! I'm **Jonathan Pathmakumar**, an aspiring software engineer passionate abou
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark"/>
 </p>
 
-### Exploring Next
+### Expanding My Skills
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=ts,react,nodejs,python,postgres,docker&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=ts,react,nodejs,express,python,postgres,docker,prisma&theme=dark"/>
 </p>
+
+### Technologies I'm Exploring
+
+- 🤖 Artificial Intelligence
+- 🧠 Multi-Agent Systems
+- 🔍 Code Intelligence
+- 🏗️ Software Architecture
+- ☁️ Backend Infrastructure
 
 ---
 
-## `03` // FEATURED PROJECTS
+## `04` // FEATURED PROJECTS
 
 <div align="center">
 
-<a href="https://github.com/JPathmakumar?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-007BFF?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/JPathmakumar/CodeMind">
+<img src="./codemind-logo.png" width="100" alt="CodeMind"/>
 </a>
-
-</div>
 
 ### 🧠 CodeMind
 
-Coding-focused software project.
+AI-powered code intelligence and developer productivity platform.
+
+[![Explore CodeMind](https://img.shields.io/badge/VIEW%20PROJECT-007BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JPathmakumar/CodeMind)
+
+</div>
 
 ### 🌐 Web Development
 
-Websites, frontend experiments, and creative builds.
+Websites, frontend experiments, and creative applications.
 
 ### ⚙️ Future Builds
 
-More applications and software projects coming soon.
+More innovative applications, AI experiments, and software engineering projects coming soon.
+
+[![Explore All Projects](https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF)](https://github.com/JPathmakumar?tab=repositories)
 
 ---
 
-## `04` // GITHUB ANALYTICS
+## `05` // GITHUB ANALYTICS
 
 <div align="center">
 
@@ -98,7 +128,7 @@ More applications and software projects coming soon.
 
 ---
 
-## `05` // CONTRIBUTION ACTIVITY
+## `06` // CONTRIBUTION ACTIVITY
 
 <div align="center">
 
@@ -108,7 +138,7 @@ More applications and software projects coming soon.
 
 ---
 
-## `06` // CONTRIBUTION SNAKE
+## `07` // CONTRIBUTION SNAKE
 
 <div align="center">
 
@@ -118,7 +148,7 @@ More applications and software projects coming soon.
 
 ---
 
-## `07` // CURRENT MISSION
+## `08` // DEVELOPER MINDSET
 
 ```javascript
 const jonathan = {
@@ -126,11 +156,19 @@ const jonathan = {
     username: "JPathmakumar",
     role: "Aspiring Software Engineer",
 
+    building: [
+        "CodeMind",
+        "AI-Powered Developer Tools",
+        "Full-Stack Applications"
+    ],
+
     learning: [
         "JavaScript",
-        "Frontend Development",
-        "Backend Development",
-        "Software Engineering"
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Python",
+        "AI & Multi-Agent Systems"
     ],
 
     philosophy: "Never stop learning.",
@@ -142,7 +180,15 @@ console.log("Mission in progress...");
 
 ---
 
+## `09` // CURRENT MISSION
+
 <div align="center">
+
+### 🧠 BUILDING THE FUTURE, ONE LINE AT A TIME.
+
+Learning. Experimenting. Building. Improving.
+
+**My goal is to turn ambitious ideas into real software.**
 
 ### ⚡ THINK. CODE. CREATE. REPEAT.
 
@@ -151,4 +197,3 @@ console.log("Mission in progress...");
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:007BFF,50:123B70,100:050B18&height=120&section=footer" width="100%"/>
 
 </div>
-
